@@ -1,11 +1,11 @@
 {
   "fear_greed": {
-    "valor": 49,
-    "classificacao": "Neutro"
+    "valor": 44,
+    "classificacao": "Medo"
   },
   "vix": {
-    "valor": 15.55
+    "valor": 16.95
   },
   "cor": "neutro",
-  "atualizado_utc": "2026-12-30T01:16:22Z"
+  "atualizado_utc": "2026-12-30T19:22:35Z"
 }
